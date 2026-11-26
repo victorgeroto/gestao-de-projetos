@@ -28,10 +28,11 @@ As atividades semanais e o Projeto Integrador foram desenvolvidos em grupo, com 
 
 Este repositório reúne todas as atividades práticas, estudos de caso e avaliações da disciplina de **Gestão de Projetos**, elaboradas a partir das diretrizes, modelos e requisitos do [repositório da disciplina](https://github.com/deivisontakatu/aula-gestao-projetos).
 
-O repositório está organizado em duas partes:
+O repositório está organizado em três partes:
 
-1. **Projeto Integrador — LabControl 4.0 (Avaliações 1 e 2):** planejamento integrado do projeto real do grupo no Projeto Integrador IV, desenvolvido na organização [**labControl4-0**](https://github.com/labControl4-0). O LabControl 4.0 é uma plataforma de monitoramento industrial com IoT/MQTT, API .NET 9 + PostgreSQL, dashboard web com planta baixa interativa e app mobile offline-first. Os artefatos cobrem TAP, partes interessadas e comunicação, escopo e EAP, cronograma e RACI, custos e EVM, qualidade, riscos, monitoramento e encerramento. O relatório final foi produzido em Word no template oficial do professor.
-2. **Atividades das Aulas 01 a 08 — Projeto FieldOps:** resolução das atividades do final de cada PDF de aula, aplicadas ao Projeto FieldOps (plataforma offline-first de inspeções técnicas em campo). Inclui TAP, EAP, cronograma (56 itens), orçamento (35 itens com PERT), Sete Ferramentas da Qualidade, RACI, plano de comunicação, riscos, aquisições e matriz Poder × Interesse.
+1. **Desafio de Gestão de Portfólio e Programas (MetalTech S.A.):** estudo de caso do professor. Inclui análise multicritério de 8 projetos industriais, estruturação de programas, distribuição do orçamento de R$ 2,5 milhões, nivelamento de recursos, roadmap de 12 meses e slide executivo para a diretoria.
+2. **Projeto Integrador — LabControl 4.0 (Avaliações 1 e 2):** planejamento integrado do projeto real do grupo no Projeto Integrador IV, desenvolvido na organização [**labControl4-0**](https://github.com/labControl4-0). O LabControl 4.0 é uma plataforma de monitoramento industrial com IoT/MQTT, API .NET 9 + PostgreSQL, dashboard web com planta baixa interativa e app mobile offline-first. Os artefatos cobrem TAP, partes interessadas e comunicação, escopo e EAP, cronograma e RACI, custos e EVM, qualidade, riscos, monitoramento e encerramento. O relatório final foi produzido em Word no template oficial do professor.
+3. **Atividades das Aulas 01 a 08 — Projeto FieldOps:** resolução das atividades do final de cada PDF de aula, aplicadas ao Projeto FieldOps (plataforma offline-first de inspeções técnicas em campo). Inclui TAP, EAP, cronograma (56 itens), orçamento (35 itens com PERT), Sete Ferramentas da Qualidade, RACI, plano de comunicação, riscos, aquisições e matriz Poder × Interesse.
 
 ---
 
@@ -41,6 +42,14 @@ O repositório está organizado em duas partes:
 gestao-de-projetos/
 │
 ├── README.md                                              # Visão geral, equipe e índice
+│
+├── 01-desafio-portfolio/                                # Desafio de Portfólio MetalTech S.A. (estudo de caso do professor)
+│   ├── README.md                                          # Visão geral do caso
+│   ├── 01-analise-portfolio.md                            # Etapa 1: análise multicritério e priorização (P1 a P8)
+│   ├── 02-programas-e-governanca.md                       # Etapa 2: programas e governança
+│   ├── 03-orcamento-e-recursos.md                         # Etapas 3 e 4: orçamento (R$ 2,5M) e recursos
+│   ├── 04-roadmap-12-meses.md                             # Etapa 5: roadmap trimestral (T1 a T4)
+│   └── 05-slide-executivo-diretoria.md                    # Entrega final: slide executivo e roteiro de 3 min
 │
 ├── 02-projeto-integrador/                                 # Projeto Integrador — LabControl 4.0
 │   ├── avaliacao-1-planejamento-inicial/                  # Avaliação 1 (5,0 pontos)
@@ -85,6 +94,12 @@ gestao-de-projetos/
 
 | Identificador | Atividade | Entregável | Status |
 |:---:|---|---|:---:|
+| **DESAFIO-01** | Desafio de Portfólio — análise | Classificação estratégica dos 8 projetos da MetalTech S.A. | Concluído |
+| **DESAFIO-02** | Estruturação de programas | Programas "Excelência Operacional" e "Qualidade 4.0" | Concluído |
+| **DESAFIO-03** | Alocação orçamentária | R$ 2,1M em 5 projetos + R$ 400k de reserva | Concluído |
+| **DESAFIO-04** | Alocação de recursos | Nivelamento de engenheiros, analistas e especialistas | Concluído |
+| **DESAFIO-05** | Roadmap de 12 meses | Planejamento em 4 trimestres | Concluído |
+| **DESAFIO-06** | Slide executivo e pitch | Slide sintético e roteiro de 3 minutos | Concluído |
 | **AVAL-01** | Avaliação 1: TAP e integração | TAP do LabControl 4.0: contexto PI-III → PI-IV, 5 objetivos SMART, premissas, restrições, marcos M1–M8 | Concluído |
 | **AVAL-02** | Avaliação 1: partes interessadas e comunicação | Registro de 10 partes interessadas, matriz Poder × Interesse, engajamento e plano de comunicação | Concluído |
 | **AVAL-03** | Avaliação 1: escopo e EAP | Requisitos RF/RNF da stack real, EAP com 8 pacotes e 60 sub-pacotes rastreáveis no GitHub, critérios de aceitação | Concluído |
